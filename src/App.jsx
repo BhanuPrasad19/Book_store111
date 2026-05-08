@@ -4,7 +4,7 @@ import Home from './components/Home'
 import BookList from './components/BookList'
 import BookDetails from './components/BookDetails'
 import Cart from './components/Cart'
-import Checkout from './components/Checkout'
+import Checkout from './components/CheckOut'
 import NotFound from './components/NotFound'
 
 const App = () => {
